@@ -1,0 +1,5 @@
+package com.developer.coder.ems.entity;
+
+public class Employee {
+
+}

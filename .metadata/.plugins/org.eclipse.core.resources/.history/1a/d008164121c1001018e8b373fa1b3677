@@ -1,0 +1,19 @@
+package com.developer.coder.ems.service;
+
+import org.springframework.stereotype.Service;
+
+import com.developer.coder.ems.dto.EmployeeDto;
+import com.developer.coder.ems.entity.Employee;
+import com.developer.coder.ems.mapper.EmployeeMapper;
+import com.developer.coder.ems.repository.EmployeeRepository;
+
+@Service
+public class EmployeeServiceImpl implements EmployeeService {
+	private EmployeeRepository repository;
+	
+	public EmployeeDto createNewEmployee(EmployeeDto employeeDto) {
+		Employee newEmployee = EmployeeMapper.mapToEmployee(employeeDto);
+		Employee savedEmployee = repository.save(newEmployee);
+		return EmployeeMapper.mapTOEmployeeDto(savedEmployee);
+	}
+}

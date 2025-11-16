@@ -1,0 +1,10 @@
+package com.developer.coder.ems.service;
+
+
+
+import com.developer.coder.ems.dto.EmployeeDto;
+
+
+public interface EmployeeService {
+	public EmployeeDto createNewEmployee(EmployeeDto employeeDto );
+}

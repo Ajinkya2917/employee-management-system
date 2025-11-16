@@ -1,0 +1,5 @@
+package com.developer.coder.ems.controller.dto;
+
+public class EmployeeDto {
+
+}

@@ -1,0 +1,5 @@
+package com.developer.coder.ems.exception;
+
+public class EmployeeResourceNotFoundException {
+
+}

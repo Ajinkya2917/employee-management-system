@@ -1,0 +1,16 @@
+ package com.developer.coder.ems.service;
+
+import org.springframework.stereotype.Service;
+
+import com.developer.coder.ems.dto.EmployeeDto;
+import com.developer.coder.ems.repository.EmployeeRepository;
+
+import lombok.AllArgsConstructor;
+
+@Service
+@AllArgsConstructor
+public class EmployeeServiceIml implements EmployeeService {
+	private EmployeeRepository employeeRepository;
+	
+	public EmployeeDto createNewEmployee(EmployeeDto employeeDto)
+}

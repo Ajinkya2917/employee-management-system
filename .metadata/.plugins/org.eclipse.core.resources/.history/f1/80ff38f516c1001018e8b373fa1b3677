@@ -1,0 +1,9 @@
+package com.developer.coder.ems.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.developer.coder.ems.entity.Employee;
+
+public interface EmployeeRepository extends JpaRepository<Employee, Long> {
+
+}
